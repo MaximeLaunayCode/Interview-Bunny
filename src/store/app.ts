@@ -87,7 +87,7 @@ const initialSettings: Settings = {
   language: 'system',
   reminders: false,
   reminderHour: 9,
-  tie: 'carrot',
+  tie: 'indigo',
 };
 
 const toggle = (list: string[], id: string) => (list.includes(id) ? list.filter((x) => x !== id) : [...list, id]);

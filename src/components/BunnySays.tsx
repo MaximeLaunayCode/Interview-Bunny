@@ -18,7 +18,7 @@ type Props = {
   bubbleSize?: 'regular' | 'large';
 };
 
-/** Bunny + speech bubble, side by side. Bunny's mouth moves while the bubble types. */
+/** Bunny + speech bubble, side by side. Bunny nods while the bubble types. */
 export function BunnySays({ text, mood = 'happy', size = 86, hop, wave, speed, style, onBunnyPress, bubbleSize }: Props) {
   const [talking, setTalking] = useState(false);
   const tie = useApp((s) => s.settings.tie);

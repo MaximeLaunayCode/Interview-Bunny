@@ -48,7 +48,7 @@ export default function Playbook() {
                   <Icon ios="arrow.right" md="arrow_forward" size={13} color="#E2600A" weight="bold" />
                 </View>
               </View>
-              <Bunny size={96} mood="proud" tie={tie === 'carrot' ? 'indigo' : tie} />
+              <Bunny size={96} mood="proud" tie={tie} />
             </LinearGradient>
           </PressableScale>
         </Link>

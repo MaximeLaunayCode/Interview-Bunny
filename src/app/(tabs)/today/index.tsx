@@ -315,7 +315,7 @@ function MockCard({ isPro }: { isPro: boolean }) {
               <Icon ios="arrow.right" md="arrow_forward" size={13} color={Brand.indigoDeep} weight="bold" />
             </View>
           </View>
-          <Bunny size={112} mood="focus" tie={tie === 'indigo' ? 'carrot' : tie} />
+          <Bunny size={112} mood="focus" tie={tie} />
         </LinearGradient>
       </PressableScale>
     </Link>

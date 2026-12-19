@@ -249,7 +249,7 @@ function Summary({ done }: { done: Done[] }) {
               {t.mock.summaryTitle}
             </T>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-              <Bunny size={120} mood={score >= 70 ? 'love' : score >= 50 ? 'proud' : 'happy'} tie={tie === 'indigo' ? 'carrot' : tie} hop={1} />
+              <Bunny size={120} mood={score >= 70 ? 'love' : score >= 50 ? 'proud' : 'happy'} tie={tie} hop={1} />
               <View style={{ alignItems: 'center', gap: 4 }}>
                 <ScoreRing value={score} size={118} stroke={12} colors={['#FFD36B', Brand.carrot]} labelColor="#fff" trackColor="rgba(255,255,255,0.18)" />
                 <T variant="footnoteBold" color="rgba(255,255,255,0.85)">

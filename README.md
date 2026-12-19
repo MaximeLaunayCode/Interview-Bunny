@@ -30,7 +30,7 @@ npx expo start
 | Mock interview: 3, 5 or 8 questions back to back, then a shareable scorecard | `src/app/mock.tsx` |
 | Playbook: 11 short articles (STAR, "tell me about yourself", nerves, salary, thank-you email template…) | `src/app/(tabs)/playbook/`, `src/content/tips.ts` |
 | Me: stats, weekly activity, profile, history, reminders, voice, haptics, language, Bunny's tie colour, Pro | `src/app/(tabs)/me/` |
-| Bunny mascot (SVG, 10 moods, blinking, ear twitch, hop, talking mouth, 6 tie colours) | `src/components/bunny/` |
+| Bunny mascot (animated WebP, 10 moods, hop, talking nod, 6 tie colours) | `src/components/bunny/` |
 | Coach engine (on-device, no server): scores structure, evidence, ownership, key words, length and filler words | `src/lib/coach.ts` |
 
 ## Apple-style details
