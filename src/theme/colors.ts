@@ -1,0 +1,77 @@
+export const Brand = {
+  carrot: '#FF7A1A',
+  carrotDeep: '#E2600A',
+  carrotSoft: '#FFEBDD',
+  indigo: '#5B5FEF',
+  indigoDeep: '#3D3DC8',
+  indigoSoft: '#ECECFF',
+  pink: '#FF9DB5',
+  blush: '#FFE1EA',
+  mint: '#2FBF71',
+  mintSoft: '#DDF6E8',
+  sun: '#FFB800',
+  sunSoft: '#FFF3CC',
+  sky: '#3DA9FC',
+  skySoft: '#DDF0FF',
+  red: '#FF453A',
+  ink: '#241B3A',
+} as const;
+
+const widen = <T extends Record<string, string>>(o: T): { [K in keyof T]: string } => o;
+
+const light = {
+  scheme: 'light' as 'light' | 'dark',
+  ...widen({
+  background: '#F5F3FA',
+  backgroundAlt: '#FFFFFF',
+  card: '#FFFFFF',
+  cardElevated: '#FFFFFF',
+  text: '#1B1430',
+  textSecondary: 'rgba(43, 35, 66, 0.62)',
+  textTertiary: 'rgba(43, 35, 66, 0.38)',
+  separator: 'rgba(60, 50, 90, 0.12)',
+  fill: 'rgba(118, 110, 150, 0.12)',
+  fillStrong: 'rgba(118, 110, 150, 0.2)',
+  tint: Brand.carrot,
+  tintSoft: Brand.carrotSoft,
+  accent: Brand.indigo,
+  accentSoft: Brand.indigoSoft,
+  success: Brand.mint,
+  successSoft: Brand.mintSoft,
+  warning: Brand.sun,
+  warningSoft: Brand.sunSoft,
+  danger: '#FF3B30',
+  shadow: '#2A1F55',
+  bubble: '#FFFFFF',
+  onTint: '#FFFFFF',
+  }),
+};
+
+const dark: typeof light = {
+  scheme: 'dark',
+  background: '#000000',
+  backgroundAlt: '#0E0C14',
+  card: '#1C1A24',
+  cardElevated: '#2A2733',
+  text: '#FFFFFF',
+  textSecondary: 'rgba(235, 232, 245, 0.64)',
+  textTertiary: 'rgba(235, 232, 245, 0.36)',
+  separator: 'rgba(235, 232, 245, 0.14)',
+  fill: 'rgba(200, 195, 230, 0.14)',
+  fillStrong: 'rgba(200, 195, 230, 0.22)',
+  tint: '#FF8A33',
+  tintSoft: 'rgba(255, 122, 26, 0.18)',
+  accent: '#7D80FF',
+  accentSoft: 'rgba(125, 128, 255, 0.2)',
+  success: '#3DD683',
+  successSoft: 'rgba(61, 214, 131, 0.18)',
+  warning: '#FFC233',
+  warningSoft: 'rgba(255, 194, 51, 0.18)',
+  danger: '#FF453A',
+  shadow: '#000000',
+  bubble: '#2A2733',
+  onTint: '#FFFFFF',
+};
+
+export const Palette = { light, dark };
+export type Theme = typeof light;
